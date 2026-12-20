@@ -31,3 +31,11 @@ git credential-manager github list
 # gh auth status --hostname github.com
 # gh auth switch --hostname github.com --user USER_A
 # gh auth switch --hostname github.com --user USER_B
+
+
+
+
+
+# Alternative authentication using GitHub App tokens
+#git config --global url."https://x-access-token:${{ $github_app_token_a }}@github.com/ORG_A/".insteadOf "https://github.com/ORG_A/"
+#git config --global url."https://x-access-token:${{ $github_app_token_b }}@github.com/ORG_B/".insteadOf "https://github.com/ORG_B/"
